@@ -1,0 +1,5 @@
+{
+  "name": "Волшебные Сказки (Magic Tales)",
+  "description": "A magical application that generates personalized children's fairytales with illustrations and voice narration using Google Gemini.",
+  "requestFramePermissions": []
+}
